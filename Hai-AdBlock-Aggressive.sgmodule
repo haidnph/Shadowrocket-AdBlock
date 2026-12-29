@@ -1,0 +1,16 @@
+#!name=Hai AdBlock Ultimate (Aggressive)
+#!desc=Ads and tracking blocker; domain rules only
+#!author=Hai
+#!version=3.1.0
+
+[Rule]
+DOMAIN,ads.inmobi.com,REJECT
+DOMAIN,ads.vungle.com,REJECT
+DOMAIN,adserver.unityads.unity3d.com,REJECT
+DOMAIN-SUFFIX,doubleclick.net,REJECT
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+DOMAIN-SUFFIX,googleadservices.com,REJECT
+DOMAIN,adservice.google.com,REJECT
+DOMAIN-SUFFIX,google-analytics.com,REJECT
+DOMAIN,app.adjust.com,REJECT
+RULE-SET,https://raw.githubusercontent.com/haidnph/Shadowrocket-AdBlock/main/generated/aggressive.list,REJECT

@@ -1,0 +1,4 @@
+# hostsVN sample format
+# License: MIT; fixture rows are format-only test data.
+0.0.0.0 adservice.google.com
+0.0.0.0 api.example-vn.test metrics.example-vn.test

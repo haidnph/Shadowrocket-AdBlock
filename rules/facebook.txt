@@ -1,0 +1,2 @@
+# No default Facebook/Meta app or shared-content hostname blocks.
+# In-feed/Reels/Stories/video ads share delivery with ordinary content.

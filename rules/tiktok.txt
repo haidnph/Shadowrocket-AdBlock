@@ -1,0 +1,2 @@
+# Analytics hostname only. No TikTok video/content CDN blocks.
+DOMAIN,analytics.tiktok.com,REJECT

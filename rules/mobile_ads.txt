@@ -1,0 +1,1 @@
+# Broad company domains are omitted because they also host non-ad services.

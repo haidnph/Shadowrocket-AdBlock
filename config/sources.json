@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "policy": "Only hosts-file hostname rows are used. Host rows become exact DOMAIN rules. No DNS/proxy/routing settings or Adblock URL/cosmetic/script rules are imported.",
+  "profiles": {
+    "standard": {
+      "description": "Balanced mobile and web ad blocking.",
+      "sources": ["adaway_default"]
+    },
+    "aggressive": {
+      "description": "Standard plus the Vietnamese hostsVN list; higher false-positive and app breakage risk.",
+      "sources": ["adaway_default", "hostsvn"]
+    }
+  },
+  "sources": [
+    {
+      "id": "adaway_default",
+      "name": "AdAway Default Blocklist",
+      "url": "https://adaway.org/hosts.txt",
+      "format": "hosts",
+      "profiles": ["standard", "aggressive"],
+      "group": "mobile_ads",
+      "enabled": true,
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_license_url": "https://github.com/AdAway/adaway.github.io/blob/master/hosts.txt",
+      "attribution": "AdAway contributors; changes: parsed hosts file to Shadowrocket exact DOMAIN rules, deduplicated and excluded protected hostnames.",
+      "min_rules": 5000,
+      "max_change_ratio": 0.5,
+      "max_bytes": 2000000
+    },
+    {
+      "id": "hostsvn",
+      "name": "hostsVN",
+      "url": "https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts",
+      "format": "hosts",
+      "profiles": ["aggressive"],
+      "group": "web_ads",
+      "enabled": true,
+      "license": "MIT",
+      "license_url": "https://github.com/bigdargon/hostsVN/blob/master/LICENSE",
+      "source_license_url": "https://github.com/bigdargon/hostsVN/blob/master/hosts",
+      "attribution": "Copyright (c) 2026 BigDargon; changes: parsed hosts file to Shadowrocket exact DOMAIN rules, deduplicated and excluded protected hostnames.",
+      "min_rules": 10000,
+      "max_change_ratio": 0.5,
+      "max_bytes": 2000000
+    }
+  ]
+}

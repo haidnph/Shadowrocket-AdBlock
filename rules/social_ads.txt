@@ -1,0 +1,1 @@
+# Social-network content hostnames are intentionally left untouched.

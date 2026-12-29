@@ -1,0 +1,43 @@
+name: Update Hai AdBlock Ultimate
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+  push:
+    paths:
+      - "scripts/**"
+      - "rules/**"
+      - "config/sources.json"
+      - "tests/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Build both profiles and refresh enabled sources
+        run: python scripts/build.py --update
+      - name: Validate module
+        run: python scripts/validate.py
+      - name: Commit changed modules and generated rule sets
+        if: github.event_name != 'pull_request'
+        run: |
+          if ! git diff --quiet -- Hai-AdBlock.sgmodule Hai-AdBlock-Aggressive.sgmodule generated/standard.list generated/aggressive.list; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add Hai-AdBlock.sgmodule Hai-AdBlock-Aggressive.sgmodule generated/standard.list generated/aggressive.list
+            git commit -m "chore: update Hai AdBlock Ultimate rules"
+            git push
+          else
+            echo "Module unchanged; no commit created."
+          fi

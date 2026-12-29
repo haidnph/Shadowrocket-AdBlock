@@ -1,0 +1,3 @@
+# Exact analytics/attribution endpoints; these can affect measurement telemetry.
+DOMAIN-SUFFIX,google-analytics.com,REJECT
+DOMAIN,app.adjust.com,REJECT

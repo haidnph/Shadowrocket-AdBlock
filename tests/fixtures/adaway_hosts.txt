@@ -1,0 +1,5 @@
+# AdAway default blocklist sample format
+# License: CC Attribution 3.0; fixture rows are format-only test data.
+127.0.0.1 localhost
+0.0.0.0 apps.admob.com
+0.0.0.0 prod-bid.applovin.com

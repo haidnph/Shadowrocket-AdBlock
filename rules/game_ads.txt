@@ -1,0 +1,4 @@
+# Advertising-specific endpoints only; rewarded ads may stop granting rewards.
+DOMAIN,ads.inmobi.com,REJECT
+DOMAIN,ads.vungle.com,REJECT
+DOMAIN,adserver.unityads.unity3d.com,REJECT

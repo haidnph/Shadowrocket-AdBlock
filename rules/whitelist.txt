@@ -1,0 +1,37 @@
+# Format: EXACT,hostname or SUFFIX,domain. Both modes exclude matching blocks;
+# these 35 entries retain the v3.0 protected service scope.
+SUFFIX,apple.com
+SUFFIX,icloud.com
+SUFFIX,icloud-content.com
+SUFFIX,apple-cloudkit.com
+SUFFIX,appstore.com
+SUFFIX,accounts.google.com
+SUFFIX,play.google.com
+SUFFIX,maps.google.com
+SUFFIX,googleapis.com
+SUFFIX,gstatic.com
+SUFFIX,googleusercontent.com
+SUFFIX,gmail.com
+SUFFIX,facebook.com
+SUFFIX,fbcdn.net
+SUFFIX,facebook.net
+SUFFIX,messenger.com
+SUFFIX,instagram.com
+SUFFIX,whatsapp.com
+SUFFIX,tiktok.com
+SUFFIX,tiktokcdn.com
+SUFFIX,byteoversea.com
+SUFFIX,zalo.me
+SUFFIX,zaloapp.com
+SUFFIX,telegram.org
+SUFFIX,telegram.me
+SUFFIX,wechat.com
+SUFFIX,weixin.qq.com
+SUFFIX,line.me
+SUFFIX,momo.vn
+SUFFIX,zalopay.vn
+SUFFIX,viettelmoney.vn
+SUFFIX,shopee.vn
+SUFFIX,lazada.vn
+SUFFIX,grab.com
+SUFFIX,be.com.vn

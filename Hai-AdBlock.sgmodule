@@ -1,101 +1,16 @@
 #!name=Hai AdBlock Ultimate
-#!desc=Chan quang cao va tracking tren iPhone
+#!desc=Ads and tracking blocker; domain rules only
 #!author=Hai
-#!version=2.0.0
+#!version=3.1.0
 
 [Rule]
-
-# ==========================
-# GOOGLE ADS
-# ==========================
+DOMAIN,ads.inmobi.com,REJECT
+DOMAIN,ads.vungle.com,REJECT
+DOMAIN,adserver.unityads.unity3d.com,REJECT
 DOMAIN-SUFFIX,doubleclick.net,REJECT
 DOMAIN-SUFFIX,googlesyndication.com,REJECT
 DOMAIN-SUFFIX,googleadservices.com,REJECT
-DOMAIN-SUFFIX,admob.com,REJECT
-DOMAIN-SUFFIX,adservice.google.com,REJECT
+DOMAIN,adservice.google.com,REJECT
 DOMAIN-SUFFIX,google-analytics.com,REJECT
-
-# ==========================
-# GAME ADS
-# ==========================
-
-# AppLovin
-DOMAIN-SUFFIX,applovin.com,REJECT
-
-# Unity Ads
-DOMAIN-SUFFIX,unityads.unity3d.com,REJECT
-DOMAIN-SUFFIX,ads.unity3d.com,REJECT
-
-# IronSource
-DOMAIN-SUFFIX,ironsrc.com,REJECT
-DOMAIN-SUFFIX,supersonicads.com,REJECT
-
-# Mintegral
-DOMAIN-SUFFIX,mintegral.com,REJECT
-
-# Vungle
-DOMAIN-SUFFIX,vungle.com,REJECT
-
-# InMobi
-DOMAIN-SUFFIX,inmobi.com,REJECT
-
-# Moloco
-DOMAIN-SUFFIX,moloco.com,REJECT
-
-# Liftoff
-DOMAIN-SUFFIX,liftoff.io,REJECT
-
-# AdColony
-DOMAIN-SUFFIX,adcolony.com,REJECT
-
-# Chartboost
-DOMAIN-SUFFIX,chartboost.com,REJECT
-
-# Tapjoy
-DOMAIN-SUFFIX,tapjoy.com,REJECT
-
-# Fyber
-DOMAIN-SUFFIX,fyber.com,REJECT
-
-# Digital Turbine
-DOMAIN-SUFFIX,digitalturbine.com,REJECT
-
-# ==========================
-# FACEBOOK TRACKING
-# ==========================
-DOMAIN-SUFFIX,facebook.net,REJECT
-
-# ==========================
-# TIKTOK TRACKING
-# ==========================
-DOMAIN-SUFFIX,analytics.tiktok.com,REJECT
-
-# ==========================
-# AD TRACKING
-# ==========================
-DOMAIN-SUFFIX,app.adjust.com,REJECT
-DOMAIN-SUFFIX,appsflyer.com,REJECT
-DOMAIN-SUFFIX,branch.io,REJECT
-DOMAIN-SUFFIX,criteo.com,REJECT
-DOMAIN-SUFFIX,criteo.net,REJECT
-DOMAIN-SUFFIX,taboola.com,REJECT
-DOMAIN-SUFFIX,outbrain.com,REJECT
-DOMAIN-SUFFIX,scorecardresearch.com,REJECT
-DOMAIN-SUFFIX,quantserve.com,REJECT
-
-# ==========================
-# ADDITIONAL AD NETWORKS
-# ==========================
-DOMAIN-SUFFIX,adsrvr.org,REJECT
-DOMAIN-SUFFIX,adform.net,REJECT
-DOMAIN-SUFFIX,advertising.com,REJECT
-DOMAIN-SUFFIX,adnxs.com,REJECT
-DOMAIN-SUFFIX,openx.net,REJECT
-DOMAIN-SUFFIX,rubiconproject.com,REJECT
-DOMAIN-SUFFIX,serving-sys.com,REJECT
-DOMAIN-SUFFIX,smartadserver.com,REJECT
-DOMAIN-SUFFIX,zedo.com,REJECT
-DOMAIN-SUFFIX,propellerads.com,REJECT
-DOMAIN-SUFFIX,popads.net,REJECT
-DOMAIN-SUFFIX,popcash.net,REJECT
-DOMAIN-SUFFIX,exoclick.com,REJECT
+DOMAIN,app.adjust.com,REJECT
+RULE-SET,https://raw.githubusercontent.com/haidnph/Shadowrocket-AdBlock/main/generated/standard.list,REJECT
